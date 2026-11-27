@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "mychannel": {
+      "command": "bun",
+      "args": ["./channel.ts"],
+      "env": { "CHANNEL_ALLOWED_HOSTS": "<your-machine>.<your-tailnet>.ts.net" }
+    }
+  }
+}
