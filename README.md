@@ -101,3 +101,7 @@ Then restart the session and update the header in both Shortcuts.
 ```bash
 bun test-e2e.ts
 ```
+
+## License
+
+MIT, see [LICENSE](LICENSE).
